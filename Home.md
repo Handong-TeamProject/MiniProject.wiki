@@ -3,6 +3,6 @@
 
 <h1> 목차 </h1>
 <h2>1. 기능 </h2>
-<p> https://github.com/2023OSSL-TeamProject/MiniProject.wiki.git</p>
+<p> [[서비스 개요 | 서비스 개요]]</p>
 <h2>2. 개발자 </h2>
 <h2>3. 개발 언어 및 환경 </h2>
