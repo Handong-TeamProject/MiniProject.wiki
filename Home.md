@@ -6,11 +6,11 @@
 <h2> 1. 기능 </h2>
 <p> [[1. 서비스 개요 | 서비스 개요]]</p>
 <h2> 2. 개발자 </h2>
-[김광일]:(https://github.com/pangil5634)
-[김동규]:(https://github.com/ehdrb01)
+김광일:[김광일][link]
+[link] : https://github.com/pangil5634
+김동규:(https://github.com/ehdrb01)
 
 Link: [Google][googlelink]
-
 [googlelink]: https://google.com "Go google"
 
 <h2> 3. 개발 언어 및 환경 </h2>
