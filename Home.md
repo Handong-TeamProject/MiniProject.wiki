@@ -7,6 +7,5 @@
 <p> [[1. 서비스 개요 | 서비스 개요]]</p>
 <h2> 2. 개발자 </h2>
 [link] : [김광일](https://github.com/pangil5634)
-[김동규](https://github.com/ehdrb01)
 
 <h2> 3. 개발 언어 및 환경 </h2>
