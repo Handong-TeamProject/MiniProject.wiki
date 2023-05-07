@@ -7,7 +7,7 @@
 <h3> [[서비스 개요 | 서비스 개요]]</h3>
 <h2> 협업 </h2>
 
-<h3> [김광일](https://github.com/pangil5634) </h3>
+[김광일](https://github.com/pangil5634)
 
 [김동규](https://github.com/ehdrb01)
 
