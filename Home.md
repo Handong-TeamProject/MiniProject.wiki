@@ -2,6 +2,9 @@
 <p>안녕하세요. 2023년도 1학기 오픈소스소프트웨어실습 미니프로젝트 팀 "H-Washer"입니다.</p>
 
 <p>학교 기숙사의 제한된 세탁기 수량으로 인한 불편함을 해소하고자 프로젝트를 시작하게 되었습니다!</p>
+
+<img width="413" alt="h-washer" src="https://github.com/2023OSSL-TeamProject/MiniProject/assets/130060480/9bed187c-2ca9-4bd9-b423-4c8e95994e4a">
+
 <hr>
 
 <h2> 1. 기능 </h2>
