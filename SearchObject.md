@@ -1,6 +1,7 @@
 <h2>조회 기능</h2>
 <p>아래의 함수들은 직접적으로 터미널 창에 들어나기 보다는 프로그램 구성에 있어서 필요한 함수들입니다.</p>
-<br>
+
+
 ```C
 void searchWasher(int num); // 세탁기 검색 함수
 struct _list *ListFind(List *list, int num); // 사용자 검색 함수
