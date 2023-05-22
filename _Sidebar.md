@@ -2,7 +2,7 @@
 1. [Home](https://github.com/2023OSSL-TeamProject/MiniProject/wiki)
 2. 서비스 소개
 * [H-Washer란?](https://github.com/2023OSSL-TeamProject/MiniProject/wiki/서비스-개요)
-* [서비스 시나리오](https://github.com/2023OSSL-TeamProject/MiniProject/wiki/서비스-개요)
+* [서비스 시나리오](https://github.com/2023OSSL-TeamProject/MiniProject/wiki/서비스-시나리오)
 3. 개발 소개
 * [구현한 기능](https://github.com/2023OSSL-TeamProject/MiniProject/wiki/구현-함수)
 * [개발 과정](https://github.com/2023OSSL-TeamProject/MiniProject/wiki/개발-과정)
