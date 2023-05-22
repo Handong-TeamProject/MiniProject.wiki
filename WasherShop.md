@@ -1,4 +1,4 @@
-<h>[9번 기능] 세탁기 shop</h2>
+<h2>[9번 기능] 세탁기 shop</h2>
 
 ```C
 void washerShop(List *list); // washer shop 이용 함수
