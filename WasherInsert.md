@@ -1,4 +1,4 @@
-<h2>[기능 7번] 세탁기</h2>
+<h2>[7번 기능] 세탁기</h2>
 
 ```C
 int WasherInsert(Washer *washerList[], List *list); // 세탁기에 사용 예약을 추가한다
