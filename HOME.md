@@ -7,7 +7,7 @@
 <br>
 <hr>
 
-<h2>1. Home </h2>
+<h2>1. 목차 </h2>
 <h3>[[Home | Home]]</h3>
 <br>
 
