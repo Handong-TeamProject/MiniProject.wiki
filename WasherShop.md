@@ -21,10 +21,14 @@ void washerShop(List *list); // washer shop 이용 함수
 <br>
 <br>
 <br>
-<p>섬유유연제 구매</p>
+<p>세제 구매</p>
 <img width="652" alt="9_WasherShop5" src="https://github.com/2023OSSL-TeamProject/MiniProject/assets/54162245/fb76440d-6127-42e0-91b9-3ff3fb0e3c0a">
 <br>
-<br>
 <img width="509" alt="9_WasherShop6" src="https://github.com/2023OSSL-TeamProject/MiniProject/assets/54162245/a928988f-8ac3-4d88-bd2a-8e008e32f2bd">
+<br>
+<br>
+<br>
+<p>섬유유연제 구매</p>
 <img width="584" alt="9_WasherShop7" src="https://github.com/2023OSSL-TeamProject/MiniProject/assets/54162245/af525c08-a5f2-4bb2-ac0e-3ed117653fc7">
+<br>
 <img width="517" alt="9_WasherShop8" src="https://github.com/2023OSSL-TeamProject/MiniProject/assets/54162245/c773be82-d33c-46eb-805a-ce28dbfce9f2">
